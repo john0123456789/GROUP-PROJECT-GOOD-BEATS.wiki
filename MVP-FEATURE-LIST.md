@@ -27,7 +27,9 @@
 * users can like/comment on other users reviews
 * logged in users can rate 1-5
 
-# 6. Production README
+# 6. Hosting on Heroku
+
+# 7. Production README
 * Brief explanation of what the app is and does
 * Link to live site
 * Link to wiki docs
