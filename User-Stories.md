@@ -45,5 +45,5 @@
 - [ ] Logged in users will be able to see other users libraries/collections as well as their own.
 - [ ] Logged in users should be able to add/remove albums to their created libraries/collections.
 
-* Reviews
+# Reviews
 * As a logged in user I should be able to write reviews for albums. As well as edit/remove existing reviews that I wrote.
