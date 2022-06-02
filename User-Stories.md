@@ -32,5 +32,18 @@
 - [ ] There will be some type of visual indication showing successful log out.
 - [ ] Once logged out, user will be redirected to home page.
 
+# Albums
+* As a logged in user I should be able to click on an album and have it show me information on said album i.e. track list, reviews
+- [ ] When clicking on album will redirect user to the album page that contains track list, reviews.
+- [ ] Logged in users should be able to add/remove albums to their created libraries/collections.
+- [ ] As a logged in user, they will see a dropdown of libraries/collections and the option to add album to selected library/collection.
 
+# Library/Collection
+* As a logged in user I should be able to create my own libraries/collections, and be able to organize them how I like.
+- [ ] Logged in users will be able to see a button to create new libraries/collections.
+- [ ] Logged in users will be able to see a delete button when on their own library page.
+- [ ] Logged in users will be able to see other users libraries/collections as well as their own.
+- [ ] Logged in users should be able to add/remove albums to their created libraries/collections.
 
+* Reviews
+* As a logged in user I should be able to write reviews for albums. As well as edit/remove existing reviews that I wrote.
