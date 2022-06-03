@@ -6,15 +6,9 @@
 * logged out users can see ratings of songs/albums/artists but not see/post actual reviews
 
 # 2. Albums
-* logged in users can (add new albums?) and review albums
 * logged in users can edit their favorite albums list
 * logged in users clicking on albums will show ordered track list
 * will show recent reviews
-
-# 3. Listened Status
-* logged in users can mark albums as "listened to" or "want to listen to"
-* users will have 2 separate lists "listened to" and "want to listen to" on profile page, that they can edit i.e. add, remove albums to said lists
-* when users click "listened to" will move it from "want to listen to" list to "listened to" list
 
 # 4. Library/Collection
 * logged in users will have library/collection that is organized by genre
