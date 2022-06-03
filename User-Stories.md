@@ -47,3 +47,11 @@
 
 # Reviews
 * As a logged in user I should be able to write reviews for albums. As well as edit/remove existing reviews that I wrote.
+- [ ] Logged in users will see reviews on album pages as well as ratings.
+- [ ] Logged in users will see a button to add reviews to albums.
+- [ ] Logged in users will be able to create reviews on albums after clicking the button.
+- [ ] Unauthorized users will be able to see ratings on album pages.
+- [ ] Logged in users will be able to 'like' an album, incrementing the like count dynamically.
+- [ ] Logged in users will be able to delete/edit their own reviews.
+
+
