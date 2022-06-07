@@ -29,9 +29,8 @@
 | title       | string    | not null              |
 | trackLists  | text      | not null              |
 | genre       | string    | not null              |
-| albumCover  | image     | not null              |
 | artist      | string    | not null              |
-| releaseDate | datetime  | not null              |
+| releaseDate | integer  | not null              |
 
 # Reviews Table 
 
