@@ -1,25 +1,19 @@
 # 1. New account creation, log in, log out
 * users can sign up, log in, log out
-* users can't use certain features without logging in (favoriting songs/artists, creating playlists, reviews)
-* logged in users are directed to profile page which displays their favorite songs/artists/playlists, and can rate/review songs (out of 5 stars)
-* logged in users can also comment on reviews, like/comment on other users reviews
-* logged out users can see ratings of songs/albums/artists but not see/post actual reviews
+* users can't use features if not signed up and logged in
+* logged in users are directed to the home page where they can navigate the site through a navbar and links
 
 # 2. Albums
-* logged in users can edit their favorite albums list
 * logged in users clicking on albums will show ordered track list
-* will show recent reviews
+* logged in users will be able to see reviews
 
-# 4. Library/Collection
-* logged in users will have library/collection that is organized by genre
-* will have total listened to (can click on and a list of listened to albums will show up)
-* users can edit i.e. add/remove genres to library
-* when users click on "listened to" status will automatically add to library/collection
+# 3. Library/Collection
+* logged in users can maintain a collection of libraries where they can add, edit, or remove libraries
+* logged in users can add albums to chosen libraries
 
-# 5. Reviews
-* logged in users can write/edit/remove their own reviews on "listened to" albums
-* users can like/comment on other users reviews
-* logged in users can rate 1-5
+# 4. Reviews
+* logged in users can write, edit, and delete reviews of albums
+* logged in users can also leave a rating between 1-5 when writing a review
 
 # 6. Hosting on Heroku
 
