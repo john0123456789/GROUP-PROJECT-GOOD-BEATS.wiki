@@ -10,34 +10,31 @@ This page displays a signup form.
 * POST /users/register
 
 # /
-This page displays ten most random albums, as well as a navigation bar with login/signup or logout buttons. Each album will have a picture that acts as a link that takes you to the album page.
+This page displays some albums, as well as a navigation bar with login/signup or logout button when signed in. Each album will have a picture that acts as a link that takes you to the album page.
 * GET /
 
 # /libraries/:id
-This page displays all of the albums in the library and will allow us to add/edit/delete libraries.
+This page displays all of the albums in the library of a logged in user and will allow the user to add, edit, and delete their owned libraries.
+* GET /libraries
 * GET /libraries/:id
-* POST /libraries
+* POST /libraries/new
 * DELETE /libraries/:id
-* PUT/PATCH /libraries/:id
-
-# /users/:id
-This page displays all of the libraries of the user
-* GET /users/:id
+* PUT /libraries/:id
 
 # /albums
-This page displays all of the albums on the websites collection sorted by release date.
+This page displays all of the available albums.
 * GET /albums
 
 # /albums/:id
-This page displays information such as tracklist/reviews for the specific album. There will be buttons to like the album, add the album to a library, and leave a review/rating.
-*GET /albums/:id
+This page displays information such as track list and reviews for the specific album. There will be buttons to leave a review as well as to edit and delete your own review. And buttons to add to library, and to create a library.
+* GET /albums/:id
 
-# /albums/:id/reviews
-This page displays all of the reviews of a specific album.
-*GET /reviews
-*POST /reviews
-*DELETE /reviews/:id
-*PUT/PATCH /reviews/:id
+# /albums/:id
+This page displays all of the reviews of a specific album with buttons that allows users to create new reviews and edit/delete their own reviews.
+* GET /albums/:id
+* POST /albums/:id
+* DELETE /reviews/:id
+* POST /albums/:id/reviews/reviewId
 
 
 
