@@ -1,57 +1,68 @@
 # Users
 
 **Sign Up**
-* As a User, I want to create an account so I can use the website.
-- [ ] A sign up button appears in the navigation for Sign Up (only when not already logged in)
-- [ ] When clicking the link/button the user is redirected to a sign up form.
-- [ ] After filling out the form and clicking a Submit button an account is created. 
-- [ ] A message is displayed to the user indicating that the account has been created. (optional)
-- [ ] The user is redirected to an appropriate page (determined by the developer)
-- [ ] The user has some indication that the user is now logged in.
-- [ ] When filling out the form incorrectly the website will inform user of the validations they failed to pass, and repopulate form with valid       
-      entries(except password).
+
+***
+> **As a User, I want to create an account so I can use the website.**
+* A link/button appears in the navigation for Sign Up (only when not already logged in)
+* When clicking the link/button the user is redirected to a sign up form.
+* After filling out the form and clicking a Submit button an account is created. 
+* A message is displayed to the user indicating that the account has been created. (optional)
+* The user is redirected to an appropriate page (determined by the developer)
+* The user has some indication that the user is now logged in. 
+
 
 **Log in**
-* As a registered user, I want to be able to log into my account to use the website.
-- [ ] When entering invalid data on the log-in form it will deny access and inform of failed login.
-- [ ] A login button appears in navigation if not logged in. 
-- [ ] When clicking button will take user to a log-in form.
-- [ ] When submitting correct login info, will login user with indication of successful login.
-- [ ] After successful login, user will be directed to their home page.
-- [ ] User will have some type of indication showing that they are currently logged in.
+> **As a User, I want to login with my previously created account so I can use the website.**
+* A link/button appears in the navigation for Log In (only when not already logged in)
+* When clicking the link/button the user is redirected to a login form. 
+* After filling out the form with username and password and clicking a Login button the user is logged in.  
+* A message is displayed to the user indicating that the user has successfully logged in (optional) 
+* The user is redirected to an appropriate page (determined by the developer)
+* The user can visually identify they’ve been logged in by having their username displayed in the navigation bar. 
+
 
 **Demo User**
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the signup and login pages to allow me to visit the 
-  site as a guest without signing up or logging in.
-- [ ] When on the signup or login page there will be a Demo User button which will allow user to log in and be given access as a normal user, to test 
-      site features and functionality.
+> **As a Project Manager, I can use a Demo Account so that I can use the application without having to use the signup form.**  
+* A link/button appears in the navigation form and/or Login Form titled “Demo Login”  (only when logged out)
+* When clicking this button/link the user is automatically logged in as a Demo User (a previously created account for testing) without the need to fill out the signup/login form. 
+* The user is redirected as if they successfully completed the Log In form.
+
 
 **Log out**
-* As a logged in user I should be able to log out so that others won't be able to use my account without my permission.
-- [ ] A "Log out" button will appear when logged in that user can click to log out.
-- [ ] There will be some type of visual indication showing successful log out.
-- [ ] Once logged out, user will be redirected to home page.
+> **As a logged in user I should be able to log out so that others won't be able to use my account without my permission.**
+* A "Log out" button will appear when logged in that user can click to log out.
+* There will be some type of visual indication showing successful log out.
+* Once logged out, user will be redirected to home page.
 
 # Albums
-* As a logged in user I should be able to click on an album and have it show me information on said album i.e. track list, reviews
-- [ ] When clicking on album will redirect user to the album page that contains track list, reviews.
-- [ ] Logged in users should be able to add/remove albums to their created libraries/collections.
-- [ ] As a logged in user, they will see a dropdown of libraries/collections and the option to add album to selected library/collection.
+> **As a logged in user I can click on an album and GET related information about that album.**
+* I can click on an album and be redirected to a page containing information on that album. (track list, release date, artist, reviews/rating, etc.)
 
 # Library/Collection
-* As a logged in user I should be able to create my own libraries/collections, and be able to organize them how I like.
-- [ ] Logged in users will be able to see a button to create new libraries/collections.
-- [ ] Logged in users will be able to see a delete button when on their own library page.
-- [ ] Logged in users will be able to see other users libraries/collections as well as their own.
-- [ ] Logged in users should be able to add/remove albums to their created libraries/collections.
+> **CREATE: As a logged in user I can create libraries so I can separate my albums into whatever groups I would like.**
+* I can click on a button to create a new library
+* Button brings up text field to name library with save and cancel buttons.
+> **READ: As a logged in user, I can view a list of all of my libraries and their contents.**
+* I can click link to view a list of albums in each specific library
+> **UPDATE: As a logged in user, I can update my list of libraries as well as their contents so I don't have to add a new library each time I want to add something to my lists.**
+* I can click a button to update the details and contents of each individual library.
+> **DELETE: As a logged in user, I can delete any library so I don't have to keep a list if I no longer need or want it.**
+* I can click on a button to completely remove library.
+* When the button is clicked, an alert should appear asking to confirm or cancel deletion.
 
 # Reviews
-* As a logged in user I should be able to write reviews for albums. As well as edit/remove existing reviews that I wrote.
-- [ ] Logged in users will see reviews on album pages as well as ratings.
-- [ ] Logged in users will see a button to add reviews to albums.
-- [ ] Logged in users will be able to create reviews on albums after clicking the button.
-- [ ] Unauthorized users will be able to see ratings on album pages.
-- [ ] Logged in users will be able to 'like' an album, incrementing the like count dynamically.
-- [ ] Logged in users will be able to delete/edit their own reviews.
+> **CREATE: As a logged in user, I can leave a review on an album so I can express my opinions on an album.**
+* I can click a link/button to 'add review'
+* When button is clicked brings up form with Title, text area for content and number rating. Form should have submit/cancel buttons.
+> **READ: As a logged in user, I can view a list of all reviews for each album.**
+* I can access all the reviews from the albums page
+> **UPDATE: As a logged in user, I can update previous reviews I've left in case I need to edit something.**
+* I can click a link on my own reviews to edit the form.
+* Link brings up same form as create but with prefilled content with save and cancel buttons.
+> **DELETE: As a logged in user, I can delete any of my own previous reviews.**
+* I can click a link to delete review.
+
+
 
 
