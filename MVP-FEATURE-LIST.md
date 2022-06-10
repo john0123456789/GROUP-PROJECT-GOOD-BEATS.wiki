@@ -15,9 +15,9 @@
 * logged in users can write, edit, and delete reviews of albums
 * logged in users can also leave a rating between 1-5 when writing a review
 
-# 6. Hosting on Heroku
+# 5. Hosting on Heroku
 
-# 7. Production README
+# 6. Production README
 * Brief explanation of what the app is and does
 * Link to live site
 * Link to wiki docs
